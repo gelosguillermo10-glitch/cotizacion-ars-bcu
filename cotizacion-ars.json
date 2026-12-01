@@ -10,7 +10,7 @@
   "actualizado": "2026-12-01T04:02:32.899Z",
   "estado": {
     "ok": true,
-    "ultimo_intento": "2026-12-01T04:02:32.899Z",
-    "mensaje": "Cotización actualizada"
+    "ultimo_intento": "2026-12-01T11:00:02.100Z",
+    "mensaje": "Sin cambios (el BCU no publicó una cotización nueva)"
   }
 }
