@@ -1,16 +1,16 @@
 {
   "moneda": "ARS",
   "base": "UYU",
-  "uyu_por_ars": 0.025308,
-  "ars_por_uyu": 39.513197,
+  "uyu_por_ars": 0.025331,
+  "ars_por_uyu": 39.47732,
   "formula": "ARS = UYU / uyu_por_ars",
-  "fecha_cotizacion": "2026-12-01",
+  "fecha_cotizacion": "2026-12-02",
   "fuente": "Banco Central del Uruguay (BCU) — servicio web de cotizaciones, moneda 500 \"PESO ARGENTINO\" (tipo vendedor)",
   "fuente_url": "https://cotizaciones.bcu.gub.uy/wscotizaciones/servlet/awsbcucotizaciones?wsdl",
-  "actualizado": "2026-12-02T11:56:14.481Z",
+  "actualizado": "2026-12-03T15:59:31.671Z",
   "estado": {
     "ok": true,
-    "ultimo_intento": "2026-12-02T17:39:20.879Z",
-    "mensaje": "Sin cambios (el BCU no publicó una cotización nueva)"
+    "ultimo_intento": "2026-12-03T15:59:31.671Z",
+    "mensaje": "Cotización actualizada"
   }
 }
