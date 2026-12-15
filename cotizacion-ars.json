@@ -9,8 +9,8 @@
   "fuente_url": "https://cotizaciones.bcu.gub.uy/wscotizaciones/servlet/awsbcucotizaciones?wsdl",
   "actualizado": "2026-12-12T06:40:43.254Z",
   "estado": {
-    "ok": true,
-    "ultimo_intento": "2026-12-14T10:03:31.737Z",
-    "mensaje": "Sin cambios (el BCU no publicó una cotización nueva)"
+    "ok": false,
+    "ultimo_intento": "2026-12-15T10:56:15.173Z",
+    "mensaje": "No se pudo consultar el BCU: fetch failed"
   }
 }
