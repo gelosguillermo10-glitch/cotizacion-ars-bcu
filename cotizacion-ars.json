@@ -10,7 +10,7 @@
   "actualizado": "2026-12-30T23:41:26.674Z",
   "estado": {
     "ok": false,
-    "ultimo_intento": "2026-12-31T20:38:07.310Z",
+    "ultimo_intento": "2027-01-01T02:57:20.827Z",
     "mensaje": "No se pudo consultar el BCU: fetch failed"
   }
 }
